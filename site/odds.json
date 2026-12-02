@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-14T23:10+00:00",
+ "updated": "2026-12-02T14:54+00:00",
  "matches": [
   {
-   "a": "Bilibili Gaming",
-   "b": "Gen.G",
-   "pa": 0.705,
+   "a": "Movistar KOI",
+   "b": "Karmine Corp",
+   "pa": 0.5,
    "source": "Polymarket",
-   "title": "LoL: Bilibili Gaming vs Gen.G (BO5) - Worlds Playoffs",
-   "url": "https://polymarket.com/event/lol-blg-gen-2026-11-14"
+   "title": "LoL: Movistar KOI vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
+   "url": "https://polymarket.com/event/lol-mkoi-kc-2026-12-05"
   },
   {
-   "a": "Gen.G",
-   "b": "Bilibili Gaming",
-   "pa": 0.295,
+   "a": "Karmine Corp",
+   "b": "Movistar KOI",
+   "pa": 0.4974,
    "source": "Kalshi",
-   "title": "Worlds Final: Gen.G vs. Bilibili Gaming",
+   "title": "Karmine Corp vs. Movistar KOI",
    "url": "https://kalshi.com/markets/kxlolgame"
   }
  ]
