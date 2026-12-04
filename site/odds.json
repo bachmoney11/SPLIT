@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T19:55+00:00",
+ "updated": "2026-12-04T10:25+00:00",
  "matches": [
   {
    "a": "T1",
    "b": "Karmine Corp",
-   "pa": 0.55,
+   "pa": 0.52,
    "source": "Polymarket",
    "title": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
    "url": "https://polymarket.com/event/lol-t1-kc-2026-12-05"
@@ -12,7 +12,7 @@
   {
    "a": "T1",
    "b": "Movistar KOI",
-   "pa": 0.7,
+   "pa": 0.695,
    "source": "Polymarket",
    "title": "LoL: T1 vs Movistar KOI (BO1) - Red Bull League of Its Own Group Stage",
    "url": "https://polymarket.com/event/lol-t1-mkoi-2026-12-05"
@@ -28,7 +28,7 @@
   {
    "a": "Karmine Corp",
    "b": "Movistar KOI",
-   "pa": 0.6142,
+   "pa": 0.61,
    "source": "Kalshi",
    "title": "Karmine Corp vs. Movistar KOI",
    "url": "https://kalshi.com/markets/kxlolgame"
@@ -36,7 +36,7 @@
   {
    "a": "Karmine Corp",
    "b": "T1",
-   "pa": 0.4422,
+   "pa": 0.4729,
    "source": "Kalshi",
    "title": "Karmine Corp vs. T1",
    "url": "https://kalshi.com/markets/kxlolgame"
@@ -44,7 +44,7 @@
   {
    "a": "Movistar KOI",
    "b": "T1",
-   "pa": 0.2938,
+   "pa": 0.3532,
    "source": "Kalshi",
    "title": "Movistar KOI vs. T1",
    "url": "https://kalshi.com/markets/kxlolgame"
